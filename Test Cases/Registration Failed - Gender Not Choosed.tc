@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Registration Failed</description>
+   <name>Registration Failed - Gender Not Choosed</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>324c137c-10f1-4262-b5f7-ae7a4d255496</testCaseGuid>
+</TestCaseEntity>

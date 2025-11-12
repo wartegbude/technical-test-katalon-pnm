@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Registration Failed</description>
+   <name>Registration Failed - Incorrect Mobile Number Format</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>51a33e68-bbc3-42aa-9247-c50f8ce8facc</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Registration Failed</description>
+   <name>Registration Failed - Blank Last Name</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ccc93d1c-e1b8-4f7e-97d5-092911ff0479</testCaseGuid>
+</TestCaseEntity>

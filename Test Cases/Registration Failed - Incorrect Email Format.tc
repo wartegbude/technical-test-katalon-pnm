@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Registration Failed</description>
+   <name>Registration Failed - Incorrect Email Format</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>88e694f6-1916-4a77-917b-e25e76a2178c</testCaseGuid>
+</TestCaseEntity>

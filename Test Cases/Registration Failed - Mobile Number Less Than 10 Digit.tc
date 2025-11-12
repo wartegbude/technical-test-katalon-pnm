@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Registration Failed</description>
+   <name>Registration Failed - Mobile Number Less Than 10 Digit</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>42814c11-7104-43cb-88d9-c45a10a9d2ea</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Registration Failed</description>
+   <name>Registration Failed - Upload Files Other Than Image Types</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e2ae6dac-f7c0-4b7d-aa41-64972b236cb6</testCaseGuid>
+</TestCaseEntity>
